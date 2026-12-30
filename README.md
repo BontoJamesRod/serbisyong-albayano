@@ -4,7 +4,7 @@
 
 A 3D sandbox game set in a playful version of Albay, Philippines. Build beside a Mayon-inspired volcano, cover it in lights, and explore eight maps.
 
-![Riding an ATV on Quituinan Hill](screenshots/quituinan.jpg)
+[![The volcano covered in lights](screenshots/mayon-lights.jpg)](screenshots/mayon-lights.jpg)
 
 ## Play
 
@@ -26,11 +26,47 @@ Needs 64-bit Windows 10 or 11 and a graphics card that supports Vulkan or Direct
 - Go fishing, or challenge somebody to a sabong (nobody gets hurt)
 - Take selfies and postcards
 
-![The ruins at sunrise](screenshots/cagsawa.jpg)
-![The boulevard at dusk](screenshots/boulevard-dusk.jpg)
-![Lights drawn on the volcano by a player](screenshots/mountain-night.jpg)
-![Houses built in the game](screenshots/house.jpg)
-![A selfie by the sea](screenshots/selfie.jpg)
+## Pictures
+
+All taken in the game on Ultra. Click one to see it in 4K.
+
+### Things to do
+
+<table>
+<tr>
+<td width="50%"><a href="screenshots/first-lights.jpg"><img src="screenshots/small/first-lights.jpg" alt="Placing the first lights"></a><br><sub>Placing the first lights</sub></td>
+<td width="50%"><a href="screenshots/building-walls.jpg"><img src="screenshots/small/building-walls.jpg" alt="Building walls around it"></a><br><sub>Building walls around it</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="screenshots/jet-ski.jpg"><img src="screenshots/small/jet-ski.jpg" alt="Jet ski"></a><br><sub>Jet ski</sub></td>
+<td width="50%"><a href="screenshots/race.jpg"><img src="screenshots/small/race.jpg" alt="Street race"></a><br><sub>Street race</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="screenshots/atv-jump.jpg"><img src="screenshots/small/atv-jump.jpg" alt="ATV jumps"></a><br><sub>ATV jumps</sub></td>
+<td width="50%"><a href="screenshots/big-catch.jpg"><img src="screenshots/small/big-catch.jpg" alt="Fishing"></a><br><sub>Fishing</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="screenshots/sabong.jpg"><img src="screenshots/small/sabong.jpg" alt="Sabong"></a><br><sub>Sabong</sub></td>
+<td width="50%"><a href="screenshots/selfie.jpg"><img src="screenshots/small/selfie.jpg" alt="Selfies"></a><br><sub>Selfies</sub></td>
+</tr>
+</table>
+
+### Places to see
+
+<table>
+<tr>
+<td width="50%"><a href="screenshots/cagsawa.jpg"><img src="screenshots/small/cagsawa.jpg" alt="Cagsawa at sunrise"></a><br><sub>Cagsawa at sunrise</sub></td>
+<td width="50%"><a href="screenshots/boulevard-palms.jpg"><img src="screenshots/small/boulevard-palms.jpg" alt="Legazpi Boulevard at golden hour"></a><br><sub>Legazpi Boulevard at golden hour</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="screenshots/quituinan.jpg"><img src="screenshots/small/quituinan.jpg" alt="Quituinan Hill"></a><br><sub>Quituinan Hill</sub></td>
+<td width="50%"><a href="screenshots/daraga.jpg"><img src="screenshots/small/daraga.jpg" alt="Daraga at sunset"></a><br><sub>Daraga at sunset</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="screenshots/cagsawa-lights.jpg"><img src="screenshots/small/cagsawa-lights.jpg" alt="Cagsawa with the lights on"></a><br><sub>Cagsawa with the lights on</sub></td>
+<td width="50%"><a href="screenshots/bay-night.jpg"><img src="screenshots/small/bay-night.jpg" alt="The bay at night"></a><br><sub>The bay at night</sub></td>
+</tr>
+</table>
 
 ## Keys
 
