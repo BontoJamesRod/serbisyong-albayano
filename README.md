@@ -2,33 +2,81 @@
 
 **Put lights on the volcano. Then go fishing.**
 
-A 3D sandbox game set in a playful version of Albay, Philippines. Build beside a Mayon-inspired volcano, cover it in lights, and explore eight maps.
+A 3D sandbox game set in a playful version of Albay, Philippines. Build beside a Mayon-inspired volcano, cover it in lights, and explore nine maps.
 
 [![The volcano covered in lights](screenshots/mayon-lights.jpg)](screenshots/mayon-lights.jpg)
 
 ## Play
 
-### [Download for Windows](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Windows.zip)
+It is free, and it plays offline. Pick your device:
 
-It is free. The download is about 430 MB.
+| | Download | Size |
+|---|---|---|
+| 🪟 **Windows** | **[Serbisyong-Albayano-Windows.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Windows.zip)** | 530 MB |
+| 📱 **Android** | **[Serbisyong-Albayano-Android.apk](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Android.apk)** | 585 MB |
+| 🍎 **Mac** | **[Serbisyong-Albayano-Mac.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Mac.zip)** | 555 MB |
+| 🐧 **Linux** | **[Serbisyong-Albayano-Linux.tar.gz](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Linux.tar.gz)** | 520 MB |
+
+There is no iPhone version.
+
+**The Android, Mac and Linux versions are new.** They were tested on a Windows PC only, not yet on real phones, Macs or Linux computers. If something goes wrong, please [tell me](https://github.com/BontoJamesRod/serbisyong-albayano/issues) and add your device's model.
+
+### Windows
 
 1. Unzip the file.
 2. Double-click **SerbisyongAlbayano.exe**.
 3. If Windows shows a blue "Windows protected your PC" box, click **More info**, then **Run anyway**. It appears because the game isn't signed by a registered company.
 
-Needs 64-bit Windows 10 or 11 and a graphics card that supports Vulkan or DirectX 12. It was tested on an RTX 3050 laptop. If it feels slow, open **Settings > Graphics** and choose **Low**.
+Needs 64-bit Windows 10 or 11 and a graphics card that supports Vulkan or DirectX 12. It was tested on an RTX 3050 laptop.
+
+### Android
+
+1. Open the download link on your phone. If it opens inside Facebook or Messenger, choose **Open in browser** first.
+2. Open the downloaded file and tap **Install**. The phone asks once to allow installs from your browser, because the game isn't on the Play Store.
+3. Play sideways. The buttons are on the screen.
+
+Needs Android 10 or newer on a 64-bit phone with Vulkan, and about 1.5 GB of free space. The game picks the picture quality for your phone. You can change it in **Settings > Graphics**.
+
+### Mac
+
+1. Unzip the file and open the game once. The Mac stops it, because it isn't signed by Apple.
+2. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
+
+Needs macOS 13 or newer with an M chip, or macOS 11 or newer with Intel. An M chip is much better.
+
+### Linux
+
+Unpack it, then run **SerbisyongAlbayano.x86_64**. Needs 64-bit Linux with Vulkan.
+
+If the game feels slow on any device, open **Settings > Graphics** and choose **Low**.
 
 ## What you can do
 
 - Light up the whole volcano, or build a wall around it
 - Build houses, roads and furniture, and watch visitors use them
+- Race around the whole volcano: 10.7 km, ten towns, four rivals
+- Earn money, board the yacht, order a drink at the bar or mix your own, and buy the yacht when you can
 - Ride a jet ski, race motorcycles, and drive five off-road vehicles
 - Go fishing, or challenge somebody to a sabong (nobody gets hurt)
+- Win medals and climb the ranks. Nothing costs real money
 - Take selfies and postcards
 
 ## Pictures
 
 All taken in the game on Ultra. Click one to see it in 4K.
+
+### New in 1.39
+
+<table>
+<tr>
+<td width="50%"><a href="screenshots/yacht.jpg"><img src="screenshots/small/yacht.jpg" alt="The yacht at Legazpi Boulevard"></a><br><sub>The yacht at Legazpi Boulevard</sub></td>
+<td width="50%"><a href="screenshots/yacht-pool.jpg"><img src="screenshots/small/yacht-pool.jpg" alt="Its private pool"></a><br><sub>Its private pool</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="screenshots/around-mayon.jpg"><img src="screenshots/small/around-mayon.jpg" alt="The race around Mayon"></a><br><sub>The race around Mayon</sub></td>
+<td width="50%"><a href="screenshots/around-mayon-fields.jpg"><img src="screenshots/small/around-mayon-fields.jpg" alt="Rice fields on the way"></a><br><sub>Rice fields on the way</sub></td>
+</tr>
+</table>
 
 ### Things to do
 
@@ -68,7 +116,7 @@ All taken in the game on Ultra. Click one to see it in 4K.
 </tr>
 </table>
 
-## Keys
+## Keys on a computer
 
 | | |
 |---|---|
@@ -77,6 +125,7 @@ All taken in the game on Ultra. Click one to see it in 4K.
 | The mountain | N |
 | Use, sit, ride, talk | E |
 | Selfie, photo mode | J, K |
+| Games and rank | G |
 | Sabong | Q |
 | Show all the keys | H |
 | Menu and travel | Esc |
