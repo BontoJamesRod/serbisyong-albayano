@@ -12,10 +12,10 @@ It is free, and it plays offline. Pick your device:
 
 | | Download | Size |
 |---|---|---|
-| 🪟 **Windows** | **[Serbisyong-Albayano-Windows.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Windows.zip)** | 530 MB |
-| 📱 **Android** | **[Serbisyong-Albayano-Android.apk](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Android.apk)** | 708 MB |
-| 🍎 **Mac** | **[Serbisyong-Albayano-Mac.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Mac.zip)** | 555 MB |
-| 🐧 **Linux** | **[Serbisyong-Albayano-Linux.tar.gz](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Linux.tar.gz)** | 521 MB |
+| 🪟 **Windows** | **[Serbisyong-Albayano-Windows.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Windows.zip)** | 466 MB |
+| 📱 **Android** | **[Serbisyong-Albayano-Android.apk](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Android.apk)** | 643 MB |
+| 🍎 **Mac** | **[Serbisyong-Albayano-Mac.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Mac.zip)** | 490 MB |
+| 🐧 **Linux** | **[Serbisyong-Albayano-Linux.tar.gz](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Linux.tar.gz)** | 456 MB |
 
 There is no iPhone version.
 
