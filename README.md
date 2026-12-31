@@ -12,10 +12,10 @@ It is free, and it plays offline. Pick your device:
 
 | | Download | Size |
 |---|---|---|
-| 🪟 **Windows** | **[Serbisyong-Albayano-Windows.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Windows.zip)** | 530 MB |
-| 📱 **Android** | **[Serbisyong-Albayano-Android.apk](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Android.apk)** | 585 MB |
-| 🍎 **Mac** | **[Serbisyong-Albayano-Mac.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Mac.zip)** | 555 MB |
-| 🐧 **Linux** | **[Serbisyong-Albayano-Linux.tar.gz](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Linux.tar.gz)** | 520 MB |
+| 🪟 **Windows** | **[Serbisyong-Albayano-Windows.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Windows.zip)** | 540 MB |
+| 📱 **Android** | **[Serbisyong-Albayano-Android.apk](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Android.apk)** | 717 MB |
+| 🍎 **Mac** | **[Serbisyong-Albayano-Mac.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Mac.zip)** | 564 MB |
+| 🐧 **Linux** | **[Serbisyong-Albayano-Linux.tar.gz](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Linux.tar.gz)** | 530 MB |
 
 There is no iPhone version.
 
@@ -35,7 +35,7 @@ Needs 64-bit Windows 10 or 11 and a graphics card that supports Vulkan or Direct
 2. Open the downloaded file and tap **Install**. The phone asks once to allow installs from your browser, because the game isn't on the Play Store.
 3. Play sideways. The buttons are on the screen.
 
-Needs Android 10 or newer on a 64-bit phone with Vulkan, and about 1.5 GB of free space. The game picks the picture quality for your phone. You can change it in **Settings > Graphics**.
+Needs Android 10 or newer on a 64-bit phone with Vulkan, and about 1.8 GB of free space. The game picks the picture quality for your phone. You can change it in **Settings > Graphics**.
 
 ### Mac
 
@@ -55,7 +55,8 @@ If the game feels slow on any device, open **Settings > Graphics** and choose **
 - Light up the whole volcano, or build a wall around it
 - Build houses, roads and furniture, and watch visitors use them
 - Race around the whole volcano: 10.7 km, ten towns, four rivals
-- Earn money, board the yacht, order a drink at the bar or mix your own, and buy the yacht when you can
+- Take the jet ski out to the yacht, order a drink at the bar or mix your own, and buy her when you can
+- Serve the fish you caught at the bar. Your cups and pictures stand behind it, and the guests talk about what you did
 - Ride a jet ski, race motorcycles, and drive five off-road vehicles
 - Go fishing, or challenge somebody to a sabong (nobody gets hurt)
 - Win medals and climb the ranks. Nothing costs real money
@@ -65,15 +66,22 @@ If the game feels slow on any device, open **Settings > Graphics** and choose **
 
 All taken in the game on Ultra. Click one to see it in 4K.
 
-### New in 1.39
+### The newest
 
 <table>
 <tr>
-<td width="50%"><a href="screenshots/yacht.jpg"><img src="screenshots/small/yacht.jpg" alt="The yacht at Legazpi Boulevard"></a><br><sub>The yacht at Legazpi Boulevard</sub></td>
-<td width="50%"><a href="screenshots/yacht-pool.jpg"><img src="screenshots/small/yacht-pool.jpg" alt="Its private pool"></a><br><sub>Its private pool</sub></td>
+<td width="50%"><a href="screenshots/yacht.jpg"><img src="screenshots/small/yacht.jpg" alt="The yacht, out in the bay"></a><br><sub>The yacht, out in the bay</sub></td>
+<td width="50%"><a href="screenshots/bartender.jpg"><img src="screenshots/small/bartender.jpg" alt="The bartender"></a><br><sub>The bartender</sub></td>
 </tr>
 <tr>
+<td width="50%"><a href="screenshots/drink.jpg"><img src="screenshots/small/drink.jpg" alt="A long pour"></a><br><sub>A long pour</sub></td>
+<td width="50%"><a href="screenshots/yacht-bar.jpg"><img src="screenshots/small/yacht-bar.jpg" alt="Your catch, your cups, your pictures"></a><br><sub>Your catch, your cups, your pictures</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="screenshots/yacht-pool.jpg"><img src="screenshots/small/yacht-pool.jpg" alt="Her private pool"></a><br><sub>Her private pool</sub></td>
 <td width="50%"><a href="screenshots/around-mayon.jpg"><img src="screenshots/small/around-mayon.jpg" alt="The race around Mayon"></a><br><sub>The race around Mayon</sub></td>
+</tr>
+<tr>
 <td width="50%"><a href="screenshots/around-mayon-fields.jpg"><img src="screenshots/small/around-mayon-fields.jpg" alt="Rice fields on the way"></a><br><sub>Rice fields on the way</sub></td>
 </tr>
 </table>
