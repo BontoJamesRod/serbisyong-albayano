@@ -12,10 +12,10 @@ It is free, and it plays offline. Pick your device:
 
 | | Download | Size |
 |---|---|---|
-| 🪟 **Windows** | **[Serbisyong-Albayano-Windows.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Windows.zip)** | 540 MB |
-| 📱 **Android** | **[Serbisyong-Albayano-Android.apk](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Android.apk)** | 717 MB |
-| 🍎 **Mac** | **[Serbisyong-Albayano-Mac.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Mac.zip)** | 564 MB |
-| 🐧 **Linux** | **[Serbisyong-Albayano-Linux.tar.gz](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Linux.tar.gz)** | 530 MB |
+| 🪟 **Windows** | **[Serbisyong-Albayano-Windows.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Windows.zip)** | 530 MB |
+| 📱 **Android** | **[Serbisyong-Albayano-Android.apk](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Android.apk)** | 708 MB |
+| 🍎 **Mac** | **[Serbisyong-Albayano-Mac.zip](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Mac.zip)** | 555 MB |
+| 🐧 **Linux** | **[Serbisyong-Albayano-Linux.tar.gz](https://github.com/BontoJamesRod/serbisyong-albayano/releases/latest/download/Serbisyong-Albayano-Linux.tar.gz)** | 521 MB |
 
 There is no iPhone version.
 
@@ -69,6 +69,10 @@ All taken in the game on Ultra. Click one to see it in 4K.
 ### The newest
 
 <table>
+<tr>
+<td width="50%"><a href="screenshots/rest.jpg"><img src="screenshots/small/rest.jpg" alt="Rest for a while, and the game films you and the view"></a><br><sub>Rest for a while, and the game films you and the view</sub></td>
+<td width="50%"><a href="screenshots/finish.jpg"><img src="screenshots/small/finish.jpg" alt="Over the finish line, like in a trailer"></a><br><sub>Over the finish line, like in a trailer</sub></td>
+</tr>
 <tr>
 <td width="50%"><a href="screenshots/yacht.jpg"><img src="screenshots/small/yacht.jpg" alt="The yacht, out in the bay"></a><br><sub>The yacht, out in the bay</sub></td>
 <td width="50%"><a href="screenshots/bartender.jpg"><img src="screenshots/small/bartender.jpg" alt="The bartender"></a><br><sub>The bartender</sub></td>
